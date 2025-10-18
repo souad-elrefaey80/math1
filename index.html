@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>Math للأطفال</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>مرحبًا بك في عالم الرياضيات!</h1>
+    <form id="childForm">
+      <label for="childName">اسم الطفل:</label>
+      <input type="text" id="childName" required>
+      <button type="submit">ابدأ اللعب</button>
+      <p id="formError"></p>
+    </form>
+
+    <div id="activity" style="display:none;">
+      <h2>اختر العملية:</h2>
+      <button onclick="generateProblem('add')">جمع</button>
+      <button onclick="generateProblem('subtract')">طرح</button>
+      <div id="problemArea"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
